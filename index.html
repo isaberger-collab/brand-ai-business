@@ -3,550 +3,469 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Isa Berger · Business Plan</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<title>Business Plan · Human Brand Strategy, Run by AI · Isa Berger</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#0C0407; --black:#000; --paper:#F8F8F8; --offwhite:#F6F6F6; --white:#fff;
-  --border:#DEDEDE;
-  --gray-800:#333; --gray-700:#4C4C4C; --gray-600:#666; --gray-500:#808080;
-  --gray-400:#999; --gray-300:#B3B3B3; --gray-200:#CCC; --gray-100:#E5E5E5; --gray-50:#F9F9F9;
-  --alert:#F84148;
-  --font:"Inter","Helvetica Neue",Arial,sans-serif;
-  --nav-w:250px;
+  --ink:#0C0407; --black:#000; --paper:#F8F8F8; --white:#FFF; --border:#DEDEDE;
+  --g800:#333; --g700:#4C4C4C; --g600:#666; --g500:#808080; --g400:#999;
+  --g200:#CCC; --g100:#E5E5E5; --g50:#F9F9F9; --alert:#F84148;
+  --font:"Inter","Helvetica Neue",Arial,sans-serif; --max:60rem;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-  margin:0;background:var(--paper);color:var(--gray-800);font-family:var(--font);
-  font-size:1rem;line-height:1.7;letter-spacing:-0.16px;-webkit-font-smoothing:antialiased;
-}
-h1,h2,h3,h4{color:var(--ink);margin:0;font-weight:600}
-a{color:inherit}
-.marker{font-size:.8125rem;letter-spacing:.02em;color:var(--gray-600);font-weight:500;text-transform:none}
-.mono-num{font-variant-numeric:tabular-nums}
-
-/* ---------- Layout ---------- */
-.shell{display:flex;min-height:100vh}
-nav.side{
-  width:var(--nav-w);flex:0 0 var(--nav-w);position:sticky;top:0;height:100vh;
-  background:var(--ink);color:var(--white);padding:2rem 1.5rem;overflow-y:auto;
-}
-nav.side .brand{font-size:1.125rem;font-weight:600;letter-spacing:-.5px;color:#fff;line-height:1.3;margin-bottom:.35rem}
-nav.side .brand small{display:block;font-weight:400;color:var(--gray-400);font-size:.8125rem;letter-spacing:0;margin-top:.4rem}
-nav.side ol{list-style:none;margin:2rem 0 0;padding:0;counter-reset:nav}
-nav.side li{counter-increment:nav;margin:.15rem 0}
-nav.side a{
-  display:flex;gap:.6rem;align-items:baseline;text-decoration:none;color:var(--gray-300);
-  font-size:.9rem;letter-spacing:-.2px;padding:.4rem .5rem;border-radius:0;transition:color .15s,background .15s;
-}
-nav.side a::before{content:"// " counter(nav,decimal-leading-zero);color:var(--gray-500);font-size:.72rem;white-space:nowrap;flex:0 0 auto}
-nav.side a:hover{color:#fff}
-nav.side a.active{color:#fff;background:rgba(255,255,255,.08)}
-nav.side .foot{margin-top:2rem;font-size:.72rem;color:var(--gray-500);line-height:1.5;border-top:1px solid rgba(255,255,255,.14);padding-top:1rem}
-
-main{flex:1 1 auto;min-width:0}
-.wrap{max-width:52rem;margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
-section.block{padding-block:clamp(3.5rem,7vw,6rem);border-bottom:1px solid var(--border)}
-section.block:last-child{border-bottom:0}
-.eyebrow{display:block;margin-bottom:1rem}
-h2.title{font-size:clamp(1.9rem,4.5vw,2.5rem);line-height:1.1;letter-spacing:-1.2px;margin-bottom:1.25rem}
-h3{font-size:1.15rem;letter-spacing:-.4px;margin-bottom:.4rem}
-p{margin:0 0 1rem}
-.lead{font-size:clamp(1.15rem,2.6vw,1.5rem);line-height:1.4;letter-spacing:-.6px;color:var(--gray-800);font-weight:400}
-.muted{color:var(--gray-600)}
-.small{font-size:.85rem;color:var(--gray-600);letter-spacing:-.1px}
-
-/* ---------- Hero ---------- */
-header.hero{background:var(--ink);color:var(--white);padding-block:clamp(4rem,10vw,7rem)}
-header.hero .marker{color:var(--gray-400)}
-header.hero h1{
-  color:#fff;font-size:clamp(2.4rem,7vw,4.25rem);line-height:1.02;letter-spacing:-.05em;
-  margin:1.25rem 0 1.5rem;font-weight:600;
-}
-header.hero .lead{color:var(--gray-200);max-width:40ch}
-header.hero .posline{
-  margin-top:2.25rem;border-left:4px solid #fff;padding-left:1.25rem;font-size:1.05rem;
-  color:#fff;font-weight:500;letter-spacing:-.3px;max-width:46ch;line-height:1.5;
-}
-.mobile-only{display:none}
-
-/* ---------- Reusable bits ---------- */
-.grid{display:grid;gap:1px;background:var(--border);border:1px solid var(--border);margin:1.5rem 0}
-.grid .cell{background:var(--paper);padding:1.4rem}
-.g2{grid-template-columns:repeat(2,1fr)}
-.g3{grid-template-columns:repeat(3,1fr)}
-.cell h3 .idx{color:var(--gray-500);font-size:.8rem;font-weight:500;margin-right:.4rem}
-
-.phase{border-top:2px solid var(--ink);padding-top:1.1rem;margin:1.75rem 0}
-.phase .tag{font-size:.78rem;letter-spacing:.02em;color:var(--gray-600);font-weight:500}
-.phase h3{margin:.35rem 0 .5rem;font-size:1.35rem;letter-spacing:-.5px}
-
-ul.clean{list-style:none;margin:.5rem 0 1rem;padding:0}
-ul.clean li{position:relative;padding-left:1.4rem;margin:.35rem 0;color:var(--gray-700)}
-ul.clean li::before{content:"";position:absolute;left:0;top:.62em;width:.55rem;height:1px;background:var(--ink)}
-
-table.tbl{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.92rem}
-table.tbl th,table.tbl td{text-align:left;padding:.7rem .8rem;border-bottom:1px solid var(--border);vertical-align:top}
-table.tbl thead th{font-weight:600;color:var(--ink);border-bottom:2px solid var(--ink);letter-spacing:-.2px}
-table.tbl td.num,table.tbl th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-table.tbl tr:last-child td{border-bottom:0}
-
-.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin:1.5rem 0}
-.stat .s{background:var(--paper);padding:1.3rem}
-.stat .num{font-size:1.9rem;font-weight:600;color:var(--ink);letter-spacing:-1px;line-height:1}
-.stat .lab{font-size:.82rem;color:var(--gray-600);margin-top:.5rem;line-height:1.35}
-
-.swot{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);margin:1.5rem 0}
-.swot .q{background:var(--paper);padding:1.3rem}
-.swot .q h4{font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:var(--gray-500);margin-bottom:.7rem;font-weight:600}
-.swot ul.clean li{font-size:.9rem;margin:.3rem 0}
-
-.timeline{margin:1.5rem 0}
-.timeline .step{display:grid;grid-template-columns:auto 1fr;gap:1.1rem;padding:1.1rem 0;border-top:1px solid var(--border)}
-.timeline .step:first-child{border-top:0}
-.timeline .when{font-weight:600;color:var(--ink);letter-spacing:-.3px;white-space:nowrap}
-.timeline .what h3{font-size:1.02rem;margin-bottom:.3rem}
-
-.note{background:var(--gray-50);border:1px solid var(--border);border-left:3px solid var(--ink);padding:1rem 1.15rem;margin:1.5rem 0;font-size:.88rem;color:var(--gray-700)}
-.note strong{color:var(--ink)}
-
-.btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--black);color:#fff;font-weight:600;
-  font-size:.9rem;letter-spacing:-.2px;padding:.85rem 1.4rem;text-decoration:none;border:0}
-.btn:hover{background:var(--gray-800)}
-.btn svg{width:18px;height:18px}
-.pill{display:inline-block;border:1px solid var(--border);padding:.15rem .6rem;font-size:.75rem;color:var(--gray-600);margin:0 .3rem .4rem 0;letter-spacing:-.1px}
-
-.toplink{display:none}
-
-/* ---------- Mobile nav (hidden on desktop) ---------- */
-.topbar,.drawer{display:none}
-@media(max-width:860px){
-  .shell{display:block}
-  nav.side{display:none}
-  .mobile-only{display:block}
-  .topbar{
-    display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:40;
-    background:var(--ink);color:#fff;padding:.9rem 1.25rem;
-  }
-  .topbar .brand{font-weight:600;font-size:.98rem;letter-spacing:-.3px}
-  .topbar button{background:none;border:1px solid rgba(255,255,255,.35);color:#fff;font:inherit;
-    font-size:.82rem;padding:.4rem .7rem;letter-spacing:-.2px;cursor:pointer}
-  .drawer{display:block;position:fixed;inset:0;z-index:50;background:var(--ink);color:#fff;padding:1.5rem 1.5rem 2rem;
-    overflow-y:auto;transform:translateY(-100%);transition:transform .25s ease;visibility:hidden}
-  .drawer.open{transform:translateY(0);visibility:visible}
-  .drawer .x{position:absolute;top:1.2rem;right:1.25rem;background:none;border:0;color:#fff;font-size:1.6rem;line-height:1;cursor:pointer}
-  .drawer ol{list-style:none;margin:2.5rem 0 0;padding:0;counter-reset:nav}
-  .drawer li{counter-increment:nav}
-  .drawer a{display:block;text-decoration:none;color:var(--gray-200);font-size:1.05rem;padding:.6rem 0;letter-spacing:-.3px}
-  .drawer a::before{content:"// " counter(nav,decimal-leading-zero) "  ";color:var(--gray-500);font-size:.8rem}
-  .g3,.g2{grid-template-columns:1fr}
-  .stat{grid-template-columns:1fr 1fr}
-  .swot{grid-template-columns:1fr}
-  .timeline .step{grid-template-columns:1fr;gap:.35rem}
-  table.tbl{font-size:.82rem}
-  table.tbl th,table.tbl td{padding:.55rem .5rem}
-}
-@media(max-width:460px){
-  .stat{grid-template-columns:1fr}
-}
+body{margin:0;background:var(--paper);color:var(--g800);font-family:var(--font);
+  font-size:16px;line-height:1.7;letter-spacing:-0.16px;-webkit-font-smoothing:antialiased;}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px;}
+a{color:var(--ink);}
+.marker{font-size:13px;letter-spacing:0;color:var(--g600);display:block;margin-bottom:14px;}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.03;letter-spacing:-3px;color:var(--white);margin:0;font-weight:600;}
+h2{font-size:clamp(1.6rem,3.6vw,2.4rem);line-height:1.08;letter-spacing:-1.4px;color:var(--ink);font-weight:600;margin:0 0 18px;}
+h3{font-size:1.15rem;letter-spacing:-0.4px;color:var(--ink);font-weight:600;margin:26px 0 8px;}
+h4{font-size:0.95rem;letter-spacing:-0.2px;color:var(--ink);font-weight:600;margin:0 0 6px;}
+p{margin:0 0 14px;color:var(--g800);}
+.lead{font-size:1.3rem;line-height:1.5;letter-spacing:-0.6px;color:var(--g700);font-weight:400;}
+strong{font-weight:600;color:var(--ink);}
+section{padding:64px 0;border-top:1px solid var(--border);}
+section:first-of-type{border-top:0;}
+.snum{font-size:13px;color:var(--g400);letter-spacing:0;display:block;margin-bottom:8px;}
+ul{margin:0 0 14px;padding-left:20px;}
+li{margin:0 0 7px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:34px;}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:20px}}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:6px 0 8px;}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--border);}
+th{font-weight:600;color:var(--ink);border-bottom:1px solid var(--ink);}
+td{color:var(--g800);}
+.tablewrap{overflow-x:auto;}
+.note{font-size:13px;color:var(--g500);margin-top:6px;}
+blockquote{border-left:4px solid var(--black);margin:0 0 14px;padding:2px 0 2px 18px;
+  font-size:1.15rem;line-height:1.5;font-weight:500;letter-spacing:-0.4px;color:var(--ink);font-style:italic;}
+/* hero */
+.hero{background:var(--ink);color:var(--white);padding:96px 0 84px;}
+.hero .marker{color:#BBB;}
+.hero .sub{font-size:1.2rem;color:#CFCFCF;letter-spacing:-0.4px;max-width:42rem;margin:22px 0 0;line-height:1.5;}
+.hero .meta{font-size:13.5px;color:var(--g500);margin-top:26px;}
+.tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:0.4px;border:1px solid currentColor;
+  padding:3px 9px;border-radius:0;vertical-align:middle;}
+.tag.pri{background:var(--ink);color:var(--white);border-color:var(--ink);}
+.tag.sec{background:transparent;color:var(--ink);}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(248,248,248,0.94);backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--border);}
+nav .wrap{display:flex;flex-wrap:wrap;gap:2px 16px;padding-top:11px;padding-bottom:11px;align-items:center;}
+nav a{font-size:12.5px;color:var(--g600);text-decoration:none;letter-spacing:-0.1px;white-space:nowrap;}
+nav a:hover{color:var(--ink);}
+nav .brand{font-weight:600;color:var(--ink);margin-right:8px;}
+/* persona cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+.card{border-top:2px solid var(--ink);padding-top:14px;}
+.card .role{font-size:12.5px;color:var(--g600);margin:2px 0 12px;}
+.card h3{margin:0;font-size:1.4rem;}
+.card blockquote{font-size:0.98rem;padding-left:14px;margin:12px 0 14px;}
+.card h4{margin-top:14px;font-size:12px;letter-spacing:0.2px;text-transform:uppercase;color:var(--g500);}
+.card p, .card ul{font-size:13.5px;line-height:1.55;color:var(--g800);}
+.card ul{padding-left:18px;margin-bottom:6px;}
+.lit{display:flex;gap:16px;font-size:12.5px;color:var(--g700);margin:2px 0 4px;}
+/* journey */
+.j{overflow-x:auto;margin-top:14px;}
+.j table{min-width:1040px;font-size:12.5px;}
+.j th.stage{background:var(--ink);color:var(--white);text-align:center;border-bottom:0;font-size:13px;}
+.j th.rowlab, .j td.rowlab{width:104px;font-weight:600;color:var(--ink);background:var(--g50);}
+.j td{border:1px solid var(--border);padding:9px 10px;line-height:1.4;}
+.j th{border:1px solid var(--border);padding:9px 10px;}
+.j tr.cta td:not(.rowlab){background:#EDEDED;font-weight:600;color:var(--ink);}
+.j tr.emo td:not(.rowlab){font-style:italic;color:var(--g700);}
+.jtitle{font-size:1.05rem;font-weight:600;color:var(--ink);margin:30px 0 2px;letter-spacing:-0.3px;}
+.jsub{font-size:13px;color:var(--g600);margin:0 0 6px;}
+/* footer */
+footer{background:var(--ink);color:#CFCFCF;padding:64px 0;}
+footer h2{color:var(--white);}
+footer a{color:var(--white);}
+.btn{display:inline-block;background:var(--white);color:var(--ink);font-weight:600;font-size:14px;
+  padding:13px 22px;text-decoration:none;margin-top:8px;}
+.disc{font-size:12.5px;color:var(--g500);margin-top:22px;}
 </style>
 </head>
 <body>
 
-<!-- Mobile top bar -->
-<div class="topbar mobile-only">
-  <span class="brand">Isa Berger · Business Plan</span>
-  <button id="menuBtn" aria-label="Open menu">Menu</button>
-</div>
-<div class="drawer" id="drawer">
-  <button class="x" id="closeBtn" aria-label="Close menu">&times;</button>
-  <div class="brand" style="font-size:1.05rem;font-weight:600">Isa Berger</div>
-  <div class="small" style="color:var(--gray-400)">Human brand strategy, run by AI</div>
+<nav><div class="wrap">
+  <span class="brand">// Brand + AI //</span>
+  <a href="#summary">Summary</a>
+  <a href="#problem">Problem</a>
+  <a href="#value">Value</a>
+  <a href="#segments">Segments</a>
+  <a href="#offer">Offer</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#competitors">Competitors</a>
+  <a href="#personas">Personas</a>
+  <a href="#journeys">Journeys</a>
+  <a href="#swot">SWOT</a>
+  <a href="#gtm">Go-to-market</a>
+  <a href="#finance">Financials</a>
+  <a href="#roadmap">Roadmap</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="marker">// Business plan · Draft v1 · July 2026 //</span>
+  <h1>Human brand strategy,<br>run by AI.</h1>
+  <p class="sub">Brand and AI enablement for incubators and small businesses. The human part decides the what and the why. The AI handles the how and the how much.</p>
+  <p class="meta">Isabela Berger Sacramento · Lisbon, Portugal · Every figure here is illustrative, for validation. Not verified market prices.</p>
+</div></header>
+
+<main class="wrap">
+
+<section id="summary">
+  <span class="snum">// 001 //</span>
+  <h2>Executive summary</h2>
+  <p>The idea brings together two things that almost never come together: the human side of branding, which is the curation and the strategy, and the AI side that actually runs that brand day to day. A client walks away with a solid positioning, an identity (optional), and a custom AI system built in Claude (skills, workflows, and prompts) so they can produce on-brand content, proposals, and design as if they had a whole team behind them.</p>
+  <p>The differentiator is not the AI on its own, because that is becoming a commodity, and it is not the strategy on its own, because any consultant can do that. It is the two of them stitched together.</p>
+  <div class="two">
+    <div>
+      <h4>The way in: incubators</h4>
+      <p>Instead of selling one by one to small business owners, start by closing deals with incubators and accelerators. One contract reaches a whole cohort of founders, brings bigger and recurring revenue, and goes straight at stability. Small businesses come in as a second front and as upside.</p>
+    </div>
+    <div>
+      <h4>Why now</h4>
+      <p>Every small business wants to use AI and has no idea where to start. The off-the-shelf tools are generic, so the real value sits in the brand-specific part, with human curation on top. A rare mix backs it: around 20 years in brand, a master's thesis on hybrid human-AI branding, and real experience building tools in Claude and training teams at Go Vocal.</p>
+    </div>
+  </div>
+</section>
+
+<section id="problem">
+  <span class="snum">// 002 //</span>
+  <h2>The problem and the opportunity</h2>
+  <div class="two">
+    <div>
+      <h4>What hurts for small businesses</h4>
+      <ul>
+        <li>No structured brand: no clear positioning, no visual or verbal consistency.</li>
+        <li>No time and no budget for a traditional agency, which is expensive and creates dependency.</li>
+        <li>Lost with AI: they know they should use it, but not how to apply it on-brand.</li>
+      </ul>
+    </div>
+    <div>
+      <h4>What hurts for incubators</h4>
+      <ul>
+        <li>They need to hand real, tangible value to cohorts, to justify the program and attract good startups.</li>
+        <li>"Brand + AI" is a current, sellable hook, but few incubators have hands-on brand mentoring.</li>
+        <li>Building it in-house is expensive and off-core, so a ready-made program is more efficient.</li>
+      </ul>
+    </div>
+  </div>
+  <h4>The market window</h4>
+  <p>AI went mainstream and ready-made tools are reaching small businesses. That validates the market, but it also turns execution into a commodity. The defensible space is the part that needs human judgment: taking one specific brand's strategy and turning it into an AI system that produces in the right tone, for the right audience, with the right value proposition. That is exactly the intersection this business works in.</p>
+</section>
+
+<section id="value">
+  <span class="snum">// 003 //</span>
+  <h2>Vision, mission, and value proposition</h2>
+  <p><strong>Vision.</strong> Make strategic brands and AI-powered autonomy accessible, so small businesses and founders can punch above their size.</p>
+  <p><strong>Mission.</strong> Deliver, accessibly and structured, a brand and a custom AI system the client runs on their own. Built so they don't depend on me.</p>
+  <blockquote>The human part decides the what and the why of the brand. The AI handles the how and the how much of the execution.</blockquote>
+  <p>The value is in the stitching between the two, and that is the part almost no competitor does. Not a strategist learning AI, and not an AI technician pretending to understand brand.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Audience</th><th>Main pain</th><th>What I deliver</th></tr>
+    <tr><td>Incubator / accelerator</td><td>Needs to hand value to the cohort, no hands-on brand + AI mentoring</td><td>Brand strategy curated by me, plus an AI system the cohort runs on its own</td></tr>
+    <tr><td>Micro and small business</td><td>No structured brand, no agency budget, lost with AI</td><td>A brand shaped by someone who gets brand, plus their own AI system, at accessible cost</td></tr>
+    <tr><td>Startup with a team</td><td>Already has a brand and people, needs productivity</td><td>An AI system for on-brand design and visual assets, plus training so the team runs it</td></tr>
+  </table>
+  </div>
+</section>
+
+<section id="segments">
+  <span class="snum">// 004 //</span>
+  <h2>Customer segments</h2>
+  <p><strong>Beachhead: incubators and accelerators.</strong> Fewer clients, bigger and recurring contracts, a nice multiplier because one contract reaches many founders. The fastest path to traction and stability, so it is the immediate sales focus.</p>
+  <p><strong>Second: micro and small businesses.</strong> Smaller ticket, short sales cycle, more volume. Many come from the incubators themselves or from referrals. Upside and a quick way to validate the methodology.</p>
+  <p><strong>Third: startups with a team.</strong> Already funded or making revenue, with a marketing, content, or design team. They buy productivity: an AI system to produce brand design and visual assets, plus team training. Higher ticket. The exact thing already delivered inside Go Vocal.</p>
+  <h4>Ideal incubator profile</h4>
+  <ul>
+    <li>Programs with recurring cohorts, so the contract repeats.</li>
+    <li>Early-stage focus, where the brand is weak and the intervention makes the biggest difference.</li>
+    <li>A leaning toward social impact or purpose-driven tech.</li>
+    <li>Process in English or Portuguese (Portugal, Spain, remote international).</li>
+  </ul>
+</section>
+
+<section id="offer">
+  <span class="snum">// 005 //</span>
+  <h2>The offer and the methodology</h2>
+  <p>Three phases, modular, so the client can take it in parts. The persona-based customer journeys mapped in Phase 1 are exactly what feeds the day-to-day workflows built in Phase 3, so the whole thing connects.</p>
+  <h3>Phase 1 · Brand Strategy (the initial mentorships)</h3>
+  <p>The core, always there. Mission, vision and values; brand personality and purpose; trends research; buyer personas; storytelling and brand voice; persona-based customer journeys.</p>
+  <h3>Phase 2 · Branding and Brand Design (optional)</h3>
+  <p>Where 20 years show, and the phase easiest to commoditize, so it is optional and priced on its own. Trends and desk research; benchmarking; brand concept and moodboard; logo and brand system.</p>
+  <h3>Phase 3 · AI Structuring (the differentiator)</h3>
+  <p>Turn the brand into a working AI setup the client operates: brand system for Claude design; brand skills (voice, narratives, visuals); reusable artifacts; day-to-day workflows mapped to the Phase 1 journey; hands-on training with self-serve material.</p>
+  <div class="two">
+    <div>
+      <h4>Format for incubators: cohort program</h4>
+      <p>Kickoff and cohort diagnosis, Module 1 Strategy, Module 2 Identity (optional), Module 3 the AI system in Claude, plus per-startup curation and a reusable kit.</p>
+    </div>
+    <div>
+      <h4>Format for small businesses: packages</h4>
+      <p>Foundations (Phase 1), Complete (Phases 1+2+3), or AI Enablement standalone (Phase 3) for whoever already has a brand.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <span class="snum">// 006 //</span>
+  <h2>Revenue model and pricing</h2>
+  <p>Pricing is time-based: <strong>hours × base rate × segment multiplier × location multiplier</strong>, with a base rate floor of EUR 95/h. The ranges below are illustrative anchors for thinking, not verified prices. Start testing at the low end and adjust. Price on value delivered, not by the hour.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Offer</th><th>Range (EUR, illustrative)</th><th>Audience / logic</th></tr>
+    <tr><td>Cohort program (per class)</td><td>3,000 to 8,000</td><td>Incubator; main source of traction</td></tr>
+    <tr><td>Incubator retainer (monthly)</td><td>1,500 to 3,000</td><td>Incubator; recurring and stable</td></tr>
+    <tr><td>Foundations package (strategy)</td><td>900 to 2,000</td><td>Small business; the way in</td></tr>
+    <tr><td>Complete package (Phases 1+2+3)</td><td>4,000 to 8,000</td><td>Small business; higher ticket</td></tr>
+    <tr><td>AI Enablement standalone</td><td>1,200 to 2,500</td><td>Whoever already has a brand</td></tr>
+    <tr><td>Brand production with AI + training (startup)</td><td>4,000 to 9,000</td><td>Startup with a team; high ticket</td></tr>
+    <tr><td>Team training (workshop / program)</td><td>1,500 to 3,500</td><td>Startup; can be sold on its own</td></tr>
+    <tr><td>AI system maintenance (monthly)</td><td>150 to 400 per client</td><td>Long-term recurring</td></tr>
+  </table>
+  </div>
+  <p class="note">Segment multipliers: micro 0.70×, small 0.85×, startup 1.00×, incubator 1.15×. Location multipliers: PT/ES 1.00×, Western/Northern EU 1.25×, UK 1.30×, US 1.40×. The interactive pricing calculator lives separately (see calculator.html in this repo).</p>
+</section>
+
+<section id="competitors">
+  <span class="snum">// 007 //</span>
+  <h2>Competitive analysis</h2>
+  <p>None of the categories covers exactly the same intersection: brand + AI + autonomy, at an accessible price, with human curation.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Category</th><th>Examples / nature</th><th>How I stand apart</th></tr>
+    <tr><td>Big brand consultancies with AI</td><td>Vivaldi, Prophet, Landor, Interbrand, Siegel+Gale, PitchKitchen</td><td>Enterprise and too expensive for my audience. I serve the segment they ignore</td></tr>
+    <tr><td>Brand strategists and boutique studios</td><td>Freelancers and small studios</td><td>They stop at the brand. I deliver the AI phase and operational autonomy</td></tr>
+    <tr><td>AI implementation consultants</td><td>Independent AI consultants for SMBs</td><td>They do AI but don't get brand. I combine the two</td></tr>
+    <tr><td>Platforms and automatic tools</td><td>Fiverr/Upwork, brand generators, ready-made AI packs</td><td>Price pressure, but no strategy and no real customization</td></tr>
+    <tr><td>In-house incubator programs</td><td>Existing business mentoring</td><td>You have business mentoring, not hands-on brand + AI</td></tr>
+  </table>
+  </div>
+  <h4>Coopetition to watch</h4>
+  <p>There are signs (to confirm at the official source) that Anthropic started offering a "Claude for Small Business" with ready-made workflows and skills. That validates the market and warns at the same time: generic workflows might come for free. So the sales story leans on what is specific to the client's brand and business, not on "I install AI".</p>
+</section>
+
+<section id="personas">
+  <span class="snum">// 008 //</span>
+  <h2>Buyer personas</h2>
+  <p>One persona per segment, built on a Persona Canvas adapted for this business. Values are a working draft to confirm.</p>
+  <div class="cards">
+
+    <div class="card">
+      <span class="tag pri">PRIMARY</span>
+      <h3>Marta, 41</h3>
+      <p class="role">Incubator program lead · Head of Programs, impact accelerator · Lisbon</p>
+      <blockquote>My whole cohort needs to walk out looking fundable, not just building good products.</blockquote>
+      <div class="lit"><span><strong>Digital</strong> high</span><span><strong>AI</strong> medium-high</span></div>
+      <h4>Goals</h4>
+      <ul><li>Hand tangible value to every founder at once</li><li>Keep the program visibly AI-forward, since funding and top applicants increasingly follow tech</li><li>Differentiate and attract better applicants</li></ul>
+      <h4>Pain points</h4>
+      <ul><li>No hands-on brand + AI in the program</li><li>Building in-house is costly and off-focus</li><li>Founders launch with weak brands</li></ul>
+      <h4>USP</h4>
+      <p>One contract equips the whole cohort with curated strategy plus an AI system they run.</p>
+      <h4>Dealbreakers</h4>
+      <ul><li>Generic, off-the-shelf content</li><li>A program that leans on her team to run</li><li>No proof it works</li></ul>
+      <h4>Where to reach her</h4>
+      <p>Referrals and ecosystem events, then LinkedIn.</p>
+    </div>
+
+    <div class="card">
+      <span class="tag sec">SECONDARY</span>
+      <h3>Sofia, 34</h3>
+      <p class="role">Micro / small business owner · Founder, small lifestyle & product brand · Porto</p>
+      <blockquote>I know my brand in my head. I just can't make it show up everywhere, on my own.</blockquote>
+      <div class="lit"><span><strong>Digital</strong> medium</span><span><strong>AI</strong> low</span></div>
+      <h4>Goals</h4>
+      <ul><li>Look credible and consistent</li><li>Produce on-brand content without a designer</li><li>Stay affordable, keep ownership and autonomy</li></ul>
+      <h4>Pain points</h4>
+      <ul><li>No positioning or consistency</li><li>No time or budget for an agency</li><li>Overwhelmed by AI, afraid of lock-in</li></ul>
+      <h4>USP</h4>
+      <p>A real brand from a pro plus her own AI to run it, modular, starting with strategy. The files are hers.</p>
+      <h4>Dealbreakers</h4>
+      <ul><li>A big upfront commitment</li><li>A jargon-heavy process</li><li>Being locked to the designer</li></ul>
+      <h4>Where to reach her</h4>
+      <p>Instagram and blogs & social, then referrals.</p>
+    </div>
+
+    <div class="card">
+      <span class="tag pri">PRIMARY</span>
+      <h3>Diogo, 32</h3>
+      <p class="role">Startup marketing / brand lead · Head of Marketing, funded startup · Lisbon / remote</p>
+      <blockquote>We can generate a hundred things with AI. None of them look like us.</blockquote>
+      <div class="lit"><span><strong>Digital</strong> very high</span><span><strong>AI</strong> high</span></div>
+      <h4>Goals</h4>
+      <ul><li>Remove the design bottleneck</li><li>On-brand consistency at speed, a self-serving team</li><li>Clear return on the time saved</li></ul>
+      <h4>Pain points</h4>
+      <ul><li>Inconsistent assets, the brand drifts</li><li>Everything waits on one designer or agency</li><li>Generic AI output</li></ul>
+      <h4>USP</h4>
+      <p>A brand-shaped AI system his team runs, proven at Go Vocal (75% adoption).</p>
+      <h4>Dealbreakers</h4>
+      <ul><li>Tooling the team won't adopt</li><li>A black box only I can run</li><li>No training or handover</li></ul>
+      <h4>Where to reach him</h4>
+      <p>LinkedIn, online ads & email, referrals.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="journeys">
+  <span class="snum">// 009 //</span>
+  <h2>Customer journeys</h2>
+  <p>Each persona's path to becoming and staying a client, across the funnel. Every stage carries a CTA to the next step, and each backstage move mitigates the pain point above it by improving the touchpoint.</p>
+
+  <p class="jtitle">Marta · Incubator program lead</p>
+  <p class="jsub">From an ecosystem contact to a recurring cohort partner.</p>
+  <div class="j"><table>
+    <tr><th class="rowlab">Stage</th><th class="stage">Discovery</th><th class="stage">Awareness</th><th class="stage">Consideration</th><th class="stage">Purchase</th><th class="stage">Service</th><th class="stage">Retention</th></tr>
+    <tr><td class="rowlab">Actions</td><td>Researches value-adds that make the program stand out.</td><td>Checks my LinkedIn, site and a demo brand-AI system.</td><td>Compares vs building in-house or other mentors.</td><td>Signs the pilot and schedules the cohort.</td><td>Runs the cohort, watching engagement and output.</td><td>Renews for next cohorts, refers peer programs.</td></tr>
+    <tr><td class="rowlab">Goals</td><td>Find something that makes founders more fundable.</td><td>Get to know the offer and the proof.</td><td>Compare value, fit and effort.</td><td>Commit with low risk.</td><td>See founders deliver and look fundable.</td><td>Keep delivering value each cohort.</td></tr>
+    <tr><td class="rowlab">Touchpoints</td><td>Google, ecosystem peers, LinkedIn, events.</td><td>LinkedIn, site, demo, one-pager.</td><td>Intro call, pitch deck, references.</td><td>Proposal, contract, kickoff.</td><td>Kickoff, workshops, curation, kit.</td><td>Retainer, results review, referrals.</td></tr>
+    <tr class="cta"><td class="rowlab">CTA</td><td>"See how brand + AI lifts a whole cohort."</td><td>"Book a free brand + AI workshop for one cohort."</td><td>"Run a low-risk discounted pilot."</td><td>"Lock your kickoff date."</td><td>"Share the cohort results with your network."</td><td>"Renew as a retainer across cohorts."</td></tr>
+    <tr class="emo"><td class="rowlab">Emotions</td><td>Searching, pressured</td><td>Curious, interested</td><td>Weighing, cautious</td><td>Committed, exposed</td><td>Hopeful, watching</td><td>Confident, proud</td></tr>
+    <tr><td class="rowlab">Pain points</td><td>Doesn't know this kind of mentoring exists.</td><td>Unsure it's turnkey or more work for her team.</td><td>Budget, and no track record to point to.</td><td>Committing budget without proof.</td><td>Cohort time and attention.</td><td>Proving ROI again each cycle.</td></tr>
+    <tr><td class="rowlab">Backstage</td><td>One-pager + presence in incubator networks so she finds me.</td><td>Ready-made workshop kit + Go Vocal proof.</td><td>Pilot offer + references + a plan that needs little of her team.</td><td>Simple contract, clear scope, flexible pilot price.</td><td>Tight cadence, self-serve material, capture proof.</td><td>Per-cohort results recap + referral perk.</td></tr>
+  </table></div>
+
+  <p class="jtitle">Sofia · Micro / small business owner</p>
+  <p class="jsub">From an overwhelmed solo founder to a confident, self-serving brand.</p>
+  <div class="j"><table>
+    <tr><th class="rowlab">Stage</th><th class="stage">Discovery</th><th class="stage">Awareness</th><th class="stage">Consideration</th><th class="stage">Purchase</th><th class="stage">Service</th><th class="stage">Retention</th></tr>
+    <tr><td class="rowlab">Actions</td><td>Looks for help making her brand consistent online.</td><td>Follows my Instagram, browses examples and the site.</td><td>Wonders if ChatGPT / Canva is enough, compares.</td><td>Books the Foundations (strategy) module.</td><td>Builds the foundation, sets up AI to make content.</td><td>Posts on-brand solo, recommends me, maybe upgrades.</td></tr>
+    <tr><td class="rowlab">Goals</td><td>Stop looking amateur without hiring an agency.</td><td>Get to know the brand and if it fits her.</td><td>Find an affordable, safe first step.</td><td>Commit small and keep ownership.</td><td>Produce on-brand content on her own.</td><td>Stay consistent and keep growing.</td></tr>
+    <tr><td class="rowlab">Touchpoints</td><td>Instagram, Google, word of mouth.</td><td>Instagram, site, DMs.</td><td>Landing page, short call, module menu.</td><td>Proposal, module menu, dates.</td><td>Mentorship sessions, templates, AI training.</td><td>Light maintenance, shoutouts, referrals.</td></tr>
+    <tr class="cta"><td class="rowlab">CTA</td><td>"See how a small brand runs itself on-brand."</td><td>"Save your spot: a strategy starter session."</td><td>"Start with strategy, add the rest later."</td><td>"Book your first session."</td><td>"Try your AI workflow on this week's post."</td><td>"Refer a fellow founder, get a perk."</td></tr>
+    <tr class="emo"><td class="rowlab">Emotions</td><td>Frustrated, hopeful</td><td>Curious, intimidated</td><td>Unsure, cautious</td><td>Nervous, excited</td><td>Learning, confident</td><td>Happy, inspired</td></tr>
+    <tr><td class="rowlab">Pain points</td><td>Thinks a real designer is out of budget.</td><td>Worried it'll be jargon-heavy and pricey.</td><td>Price, time, and fear of lock-in.</td><td>Spending money as a solo operator.</td><td>Little time, overwhelmed learning AI.</td><td>Might drift or forget the brand over time.</td></tr>
+    <tr><td class="rowlab">Backstage</td><td>Approachable content + before/after examples for small brands.</td><td>Plain-language content + a clear, affordable entry package.</td><td>Modular pricing + "the files are yours" to kill lock-in fear.</td><td>Small first ticket, clear deliverables, easy scheduling.</td><td>Bite-size sessions + ready skills so she gets quick wins.</td><td>Optional maintenance + check-in nudges + referral perk.</td></tr>
+  </table></div>
+
+  <p class="jtitle">Diogo · Startup marketing / brand lead</p>
+  <p class="jsub">From a design-bottlenecked team to on-brand output at speed.</p>
+  <div class="j"><table>
+    <tr><th class="rowlab">Stage</th><th class="stage">Discovery</th><th class="stage">Awareness</th><th class="stage">Consideration</th><th class="stage">Purchase</th><th class="stage">Service</th><th class="stage">Retention</th></tr>
+    <tr><td class="rowlab">Actions</td><td>Hunts for a way to scale on-brand output.</td><td>Reads the case, checks the site and a scoped demo.</td><td>Weighs in-house vs external, checks security.</td><td>Approves scope and kicks off the build.</td><td>Team learns the system, first assets ship fast.</td><td>Team self-serves, he champions it, refers peers.</td></tr>
+    <tr><td class="rowlab">Goals</td><td>Kill the design bottleneck.</td><td>Judge if it's real and team-ready.</td><td>Clear ROI and a plan the team will use.</td><td>Start with a plan the team adopts.</td><td>On-brand output at speed, a self-serving team.</td><td>Keep output on-brand as the brand evolves.</td></tr>
+    <tr><td class="rowlab">Touchpoints</td><td>LinkedIn, Google, peer referrals.</td><td>LinkedIn, site, demo, email.</td><td>Discovery call, pitch deck, references.</td><td>Modular proposal, contract, kickoff.</td><td>Build sprints, workshops, quizzes, docs.</td><td>Maintenance retainer, results review, referrals.</td></tr>
+    <tr class="cta"><td class="rowlab">CTA</td><td>"See how a team ships on-brand with AI."</td><td>"Book a production-flow diagnosis."</td><td>"Scope a Build + Training engagement."</td><td>"Approve scope and set the kickoff."</td><td>"Ship your first on-brand asset this sprint."</td><td>"Add monthly maintenance to keep it current."</td></tr>
+    <tr class="emo"><td class="rowlab">Emotions</td><td>Pressured, searching</td><td>Interested, evaluating</td><td>Analytical, cautious</td><td>Decisive, hopeful</td><td>Encouraged, faster</td><td>Confident, proud</td></tr>
+    <tr><td class="rowlab">Pain points</td><td>Skeptical AI can stay on-brand.</td><td>Worried the team won't adopt it.</td><td>Adoption risk and budget approval.</td><td>Budget sign-off, proof of adoption.</td><td>Fitting training into a busy team.</td><td>The system drifts as the brand changes.</td></tr>
+    <tr><td class="rowlab">Backstage</td><td>Thought-leadership + Go Vocal proof (75%) where he looks.</td><td>Demo tailored to his stack + an adoption story.</td><td>ROI framing (time saved) + security answers + handover plan.</td><td>Modular Build / Build + Training + success metrics up front.</td><td>Self-serve material + quizzes + docs so it fits around work.</td><td>Maintenance retainer + time-saved reporting + refresh cadence.</td></tr>
+  </table></div>
+</section>
+
+<section id="swot">
+  <span class="snum">// 010 //</span>
+  <h2>SWOT</h2>
+  <div class="two">
+    <div>
+      <h4>Strengths</h4>
+      <ul><li>~20 years in brand, leading rebrands</li><li>Naru Express: 20+ clients, 95% satisfaction</li><li>An applied thesis on branding with AI (rare)</li><li>Claude tooling built and taught at Go Vocal</li><li>Bilingual PT/EN, teaching and mentoring profile</li></ul>
+      <h4>Opportunities</h4>
+      <ul><li>Timing: every small business wants AI</li><li>A possible part-time move frees capacity</li><li>Incubators as a wholesale channel</li><li>Recurring revenue from maintenance</li><li>Scale through templates and a reusable library</li></ul>
+    </div>
+    <div>
+      <h4>Weaknesses</h4>
+      <ul><li>The business depends on my time (bottleneck)</li><li>Personal brand still reads as "looking for a job"</li><li>No sales funnel set up yet</li><li>Not much B2B sales experience</li><li>Current portfolio shows design, not this service</li></ul>
+      <h4>Threats</h4>
+      <ul><li>AI making execution cheaper</li><li>Ready-made tools lowering perceived value</li><li>Low-cost competition</li><li>Go Vocal contract risk (check exclusivity / non-compete)</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="gtm">
+  <span class="snum">// 011 //</span>
+  <h2>Go-to-market (incubators first)</h2>
+  <p>One cohort contract brings revenue and social proof fast, and every cohort is a funnel of future direct clients.</p>
+  <h4>Sales motion</h4>
   <ol>
-    <li><a href="#summary">Executive summary</a></li>
-    <li><a href="#opportunity">The opportunity</a></li>
-    <li><a href="#positioning">Positioning</a></li>
-    <li><a href="#segments">Who I serve</a></li>
-    <li><a href="#offer">The offer</a></li>
-    <li><a href="#how">How it works</a></li>
-    <li><a href="#pricing">Pricing</a></li>
-    <li><a href="#competition">The landscape</a></li>
-    <li><a href="#swot">SWOT</a></li>
-    <li><a href="#gtm">Go to market</a></li>
-    <li><a href="#financials">Financials</a></li>
-    <li><a href="#risks">Risks</a></li>
-    <li><a href="#roadmap">90 day roadmap</a></li>
-    <li><a href="#kpis">KPIs</a></li>
-    <li><a href="#contact">Let's talk</a></li>
+    <li><strong>Foot in the door:</strong> a free "brand + AI" workshop for one cohort.</li>
+    <li><strong>Discounted pilot:</strong> a first cohort at a reduced price for a testimonial and a case.</li>
+    <li><strong>Cohort contract:</strong> full price on the next cohort.</li>
+    <li><strong>Retainer:</strong> turn it into an ongoing deal across cohorts.</li>
   </ol>
-</div>
+  <h4>Real targets in Portugal and Spain</h4>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Incubator / accelerator</th><th>Location</th><th>Why</th></tr>
+    <tr><td>Maze Impact</td><td>Lisbon</td><td>Social / environmental impact focus. Top priority</td></tr>
+    <tr><td>Startup Lisboa</td><td>Lisbon</td><td>One of the biggest, 200+ startups, recurring cohorts</td></tr>
+    <tr><td>Unicorn Factory Lisboa</td><td>Lisbon</td><td>Incubation and scale programs, wide network</td></tr>
+    <tr><td>Lispolis</td><td>Lisbon</td><td>Incubation center, many resident startups</td></tr>
+    <tr><td>Taguspark</td><td>Oeiras</td><td>Science and tech incubator, multi-year cohorts</td></tr>
+    <tr><td>ANJE</td><td>Lisbon / Porto</td><td>National network of young entrepreneurs</td></tr>
+    <tr><td>Wayra (Telefónica)</td><td>Madrid / Barcelona</td><td>Corporate accelerator, hubs in several cities</td></tr>
+    <tr><td>SeedRocket</td><td>Madrid / Barcelona</td><td>Pioneer tech accelerator</td></tr>
+    <tr><td>Bcombinator</td><td>Barcelona</td><td>Big chunk of the Spanish ecosystem</td></tr>
+  </table>
+  </div>
+  <p class="note">Starting list from public research. Confirm contact, cohort calendar and fit before reaching out. Prioritize the impact-focused ones.</p>
+</section>
 
-<div class="shell">
-  <!-- Desktop sidebar -->
-  <nav class="side">
-    <div class="brand">Isa Berger<small>Human brand strategy, run by AI. A working business plan.</small></div>
-    <ol>
-      <li><a href="#summary" data-sec="summary">Executive summary</a></li>
-      <li><a href="#opportunity" data-sec="opportunity">The opportunity</a></li>
-      <li><a href="#positioning" data-sec="positioning">Positioning</a></li>
-      <li><a href="#segments" data-sec="segments">Who I serve</a></li>
-      <li><a href="#offer" data-sec="offer">The offer</a></li>
-      <li><a href="#how" data-sec="how">How it works</a></li>
-      <li><a href="#pricing" data-sec="pricing">Pricing</a></li>
-      <li><a href="#competition" data-sec="competition">The landscape</a></li>
-      <li><a href="#swot" data-sec="swot">SWOT</a></li>
-      <li><a href="#gtm" data-sec="gtm">Go to market</a></li>
-      <li><a href="#financials" data-sec="financials">Financials</a></li>
-      <li><a href="#risks" data-sec="risks">Risks</a></li>
-      <li><a href="#roadmap" data-sec="roadmap">90 day roadmap</a></li>
-      <li><a href="#kpis" data-sec="kpis">KPIs</a></li>
-      <li><a href="#contact" data-sec="contact">Let's talk</a></li>
-    </ol>
-    <div class="foot">Working proposal · figures illustrative until confirmed · Lisbon</div>
-  </nav>
+<section id="finance">
+  <span class="snum">// 012 //</span>
+  <h2>Financial projections</h2>
+  <p>Low fixed costs, mostly my time, subcontractors per project, and tools. A high-margin service with almost no upfront capital. Illustrative monthly scenarios for validation.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Scenario</th><th>Mix</th><th>Revenue / month (illustrative)</th></tr>
+    <tr><td>Conservative</td><td>1 small package + prospecting incubators</td><td>~1,500 EUR</td></tr>
+    <tr><td>Base</td><td>2 medium packages OR 1 package + 1 cohort</td><td>~5,000 to 6,000 EUR</td></tr>
+    <tr><td>Stretch</td><td>1 incubator retainer + 2 packages + some recurring</td><td>~8,000 to 10,000 EUR</td></tr>
+  </table>
+  </div>
+  <p>The path to stability is turning one or two incubator contracts into recurring revenue that covers the income floor. Everything from small businesses is extra margin.</p>
+  <h3>Migration triggers</h3>
+  <p>Objective criteria to reduce or leave the job: contracted recurring revenue covering an agreed share of cost of living; at least two signed incubator contracts; a qualified pipeline for the next cohorts; a cash cushion of a few months. Keep the job while validating, drop to part-time once recurring firms up, then consider leaving fully.</p>
+</section>
 
-  <main>
-    <!-- HERO -->
-    <header class="hero">
-      <div class="wrap">
-        <span class="marker">// Business Plan · 2026 //</span>
-        <h1>Human brand strategy,<br>run by AI.</h1>
-        <p class="lead">I help founders and teams build a real brand, and then hand them the AI system to actually run it day to day.</p>
-        <div class="posline">The human part decides the what and the why. The AI handles the how and the how much.</div>
-      </div>
-    </header>
+<section id="risks">
+  <span class="snum">// 013 //</span>
+  <h2>Risks and mitigation</h2>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Risk</th><th>Mitigation</th></tr>
+    <tr><td>Dependence on my time (bottleneck)</td><td>Reusable library + subcontractors; productize into cohorts vs 1:1</td></tr>
+    <tr><td>AI commoditizes execution</td><td>Anchor value in strategy and curation, not installing AI</td></tr>
+    <tr><td>Slow B2B sales cycle</td><td>Free workshop as a quick way in; keep packages for cash flow</td></tr>
+    <tr><td>Conflict with Go Vocal contract</td><td>Check exclusivity / non-compete before serving clients</td></tr>
+    <tr><td>Personal brand reads as job-seeking</td><td>Update portfolio and LinkedIn before active prospecting</td></tr>
+    <tr><td>Not much sales experience</td><td>Start with low-risk pilots; have a script and materials ready</td></tr>
+  </table>
+  </div>
+</section>
 
-    <!-- 01 EXEC SUMMARY -->
-    <section class="block" id="summary">
-      <div class="wrap">
-        <span class="eyebrow marker">// 01 · Executive summary //</span>
-        <h2 class="title">The short version</h2>
-        <p class="lead">I'm Isabela Berger, a brand designer with around 20 years in the craft, based in Lisbon. I sell one thing that rarely comes together: curated, human brand strategy plus the AI infrastructure to run that brand every day.</p>
-        <p>Most people can get you strategy, or sell you AI tools. The gap, and honestly the whole point, is the stitching between the two. I build the brand with you, then I set it up inside Claude as skills, systems and day to day workflows, and I train your team so they can run it without me in the room.</p>
-        <p>I'm starting with incubators and accelerators as the main front, because one contract reaches a whole cohort of founders and it's the fastest path to recurring, stable revenue. Micro businesses and funded startups run in parallel as secondary and higher ticket work.</p>
-        <div class="stat">
-          <div class="s"><div class="num">~20 yrs</div><div class="lab">In brand design, across agencies and in-house teams</div></div>
-          <div class="s"><div class="num">75%</div><div class="lab">Company adoption of the Claude tooling I built and taught at Go Vocal</div></div>
-          <div class="s"><div class="num">3</div><div class="lab">Segments run in parallel: incubators, micro businesses, funded startups</div></div>
-        </div>
-        <p class="small muted">Note: this is a working plan. Prices, dates and projections are illustrative until I confirm them against real numbers.</p>
-      </div>
-    </section>
+<section id="roadmap">
+  <span class="snum">// 014 //</span>
+  <h2>First 90 days roadmap</h2>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Phase</th><th>Focus</th><th>Deliverables</th></tr>
+    <tr><td>Weeks 1–2</td><td>Offer foundation</td><td>Name packages and cohort program, define methodology, check Go Vocal contract</td></tr>
+    <tr><td>Weeks 3–4</td><td>Sales materials</td><td>One-pager PT/EN, pitch deck, updated portfolio, demo AI brand system</td></tr>
+    <tr><td>Weeks 5–8</td><td>Incubator prospecting</td><td>Reach out to 5–10 incubators, offer 1 free workshop</td></tr>
+    <tr><td>Weeks 6–10</td><td>Pilot</td><td>Run 1 discounted cohort pilot, collect testimonial and case</td></tr>
+    <tr><td>Weeks 9–12</td><td>Conversion and recurring</td><td>Close 1–2 full-price contracts, propose a retainer, review triggers</td></tr>
+  </table>
+  </div>
+  <h3>Success metrics (KPIs)</h3>
+  <p>Incubators in conversation and signed contracts; monthly recurring revenue (the key stability metric); average ticket per program and package; conversion rate from workshop to pilot to contract; small businesses picked up through cohorts; satisfaction and testimonials.</p>
+</section>
 
-    <!-- 02 OPPORTUNITY -->
-    <section class="block" id="opportunity">
-      <div class="wrap">
-        <span class="eyebrow marker">// 02 · The opportunity //</span>
-        <h2 class="title">Why now</h2>
-        <p>Two things are true at the same time. First, AI can now produce a lot of the "how" of a brand, so the content, the assets, the day to day production. Second, most founders still launch with a weak, inconsistent brand because nobody sat with them on the "what" and the "why" first.</p>
-        <p>So you get a funny gap. Teams either have strategy on a nice slide that never gets used, or they have AI spitting out generic stuff with no brand behind it. Neither one works on its own.</p>
-        <p>On top of that, the money is following AI. In 2025 AI took roughly half of global venture funding, and recent Y Combinator batches have been heavily AI focused. Incubators feel this. They want to look AI forward and hand real, tangible value to every founder, without building a whole brand and AI capability in house.</p>
-        <div class="note"><strong>The order of magnitude</strong> on those funding figures varies by source (roughly 48 to 61 percent for 2025, and around 60 percent for recent YC batches) and it's post my knowledge cutoff, so treat it as directional, not exact. Worth verifying from a primary source before it goes into anything client facing.</div>
-      </div>
-    </section>
+</main>
 
-    <!-- 03 POSITIONING -->
-    <section class="block" id="positioning">
-      <div class="wrap">
-        <span class="eyebrow marker">// 03 · Positioning //</span>
-        <h2 class="title">What makes this different</h2>
-        <p class="lead">The differentiator isn't the AI. AI is a commodity now. And it isn't the strategy alone, any good consultant does strategy. It's the stitching between them, backed by real proof.</p>
-        <div class="grid g3">
-          <div class="cell"><h3><span class="idx">01</span>The human part</h3><p class="small">Curated brand strategy, decided with you. Mission, personality, voice, personas, journeys. The what and the why.</p></div>
-          <div class="cell"><h3><span class="idx">02</span>The AI part</h3><p class="small">Your brand set up inside Claude as skills, systems and workflows your team runs. The how and the how much.</p></div>
-          <div class="cell"><h3><span class="idx">03</span>The proof</h3><p class="small">~20 years in brand, a master's thesis on hybrid human and AI branding, and tooling adopted by 75% of a company.</p></div>
-        </div>
-        <p>The through line in everything I do is clarity. Less confusion, focus on what matters, breathing room. A brand you can actually run, not a 60 page guideline nobody opens.</p>
-      </div>
-    </section>
+<footer><div class="wrap">
+  <span class="marker" style="color:#BBB;">// Let's talk //</span>
+  <h2>Human brand strategy, run by AI.</h2>
+  <p>Isabela Berger · Brand Designer &amp; Art Director</p>
+  <p><a href="mailto:isaberger@gmail.com">isaberger@gmail.com</a> &nbsp;·&nbsp; <a href="https://isaberger.com">isaberger.com</a></p>
+  <a class="btn" href="calculator.html">Open the pricing calculator</a>
+  <p class="disc">This is a working draft (v1, July 2026). Every price, date and persona value is illustrative and to be validated before anything goes to a client.</p>
+</div></footer>
 
-    <!-- 04 SEGMENTS -->
-    <section class="block" id="segments">
-      <div class="wrap">
-        <span class="eyebrow marker">// 04 · Who I serve //</span>
-        <h2 class="title">Three segments, in parallel</h2>
-        <p>They feed each other. Micro clients often come out of the incubator cohorts, and the startup work is the highest ticket. But incubators are the main front because one contract reaches many founders.</p>
-
-        <div class="phase">
-          <span class="tag">// Primary · start now //</span>
-          <h3>Incubators &amp; accelerators</h3>
-          <p class="small">Cohort programs. One contract equips a whole cohort with curated strategy plus an AI system they run. Recurring revenue, fastest path to stability. Meet <strong>Marta, 41</strong>, Head of Programs at an impact leaning accelerator running two to three cohorts a year.</p>
-        </div>
-        <div class="phase">
-          <span class="tag">// Secondary //</span>
-          <h3>Micro &amp; small businesses</h3>
-          <p class="small">Packaged, smaller ticket, higher volume, often sourced from the cohorts. Meet <strong>Sofia, 34</strong>, founder of a small lifestyle brand in Porto, solo, wants to look credible and consistent without a designer on payroll.</p>
-        </div>
-        <div class="phase">
-          <span class="tag">// Higher ticket //</span>
-          <h3>Startups with a team</h3>
-          <p class="small">They already have a brand and people, so they buy productivity: an AI system for on brand design and asset production, plus team training. Meet <strong>Diogo, 32</strong>, Head of Marketing at a funded startup, wants to remove the design bottleneck and prove ROI on time saved.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 05 OFFER -->
-    <section class="block" id="offer">
-      <div class="wrap">
-        <span class="eyebrow marker">// 05 · The offer //</span>
-        <h2 class="title">Three phases, modular</h2>
-        <p>You can start with just the strategy and add the rest later, or go end to end. Phase 1 journeys feed the Phase 3 workflows, so the whole thing connects instead of sitting in separate documents.</p>
-
-        <div class="phase">
-          <span class="tag">// Phase 1 · always on //</span>
-          <h3>Brand strategy</h3>
-          <p class="small">Delivered as mentorship. Mission, vision and values, brand personality and purpose, trends research, buyer personas, storytelling and brand voice, and persona based customer journeys.</p>
-        </div>
-        <div class="phase">
-          <span class="tag">// Phase 2 · optional //</span>
-          <h3>Brand design</h3>
-          <p class="small">Desk research and benchmarking, brand concept and moodboard, logo and brand system, guidelines, asset templates for social, decks and business cards, and website visual direction. Files are editable, print ready and web ready, and they're yours.</p>
-        </div>
-        <div class="phase">
-          <span class="tag">// Phase 3 · the differentiator //</span>
-          <h3>AI structuring</h3>
-          <p class="small">Your brand set up inside Claude: brand skills for voice, narratives and visuals, reusable artifacts, and day to day workflows mapped to the customer journey. Plus hands on team training with self serve material, exercises and quizzes so the team keeps going without me.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 06 HOW -->
-    <section class="block" id="how">
-      <div class="wrap">
-        <span class="eyebrow marker">// 06 · How it works //</span>
-        <h2 class="title">From strategy to a system the team runs</h2>
-        <ul class="clean">
-          <li>We start with an immersion into where the brand is today, the tone of voice and the real use cases.</li>
-          <li>In Phase 1 we decide the strategy together, and I map a customer journey per persona. That journey is the backbone.</li>
-          <li>If design is in scope, Phase 2 turns the strategy into a visual system and the templates the team uses every day.</li>
-          <li>In Phase 3 I translate the journey into actual AI workflows inside Claude, so each moment of the journey has a workflow behind it.</li>
-          <li>Then I train the team, hand over self serve material, and step back. The goal is a system they run, not a black box only I can touch.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- 07 PRICING -->
-    <section class="block" id="pricing">
-      <div class="wrap">
-        <span class="eyebrow marker">// 07 · Pricing //</span>
-        <h2 class="title">Time based, with multipliers</h2>
-        <p>Pricing is transparent and built from hours, not a mystery number. The formula is simple:</p>
-        <div class="note" style="border-left-color:var(--ink);font-size:.95rem;color:var(--ink)"><strong>Price = hours &times; base rate &times; segment multiplier &times; location multiplier</strong></div>
-        <p class="small muted">Base rate is <strong>EUR 95 / h</strong>, my break even floor. The effective rate is base &times; segment &times; location, and I flag it in red if it ever drops below the floor.</p>
-
-        <h3 style="margin-top:1.75rem">Segment multipliers</h3>
-        <table class="tbl">
-          <thead><tr><th>Segment</th><th class="num">Multiplier</th><th class="num">Effective rate (PT)</th></tr></thead>
-          <tbody>
-            <tr><td>Micro business</td><td class="num">0.70&times;</td><td class="num" style="color:var(--alert)">~EUR 67 *</td></tr>
-            <tr><td>Small business</td><td class="num">0.85&times;</td><td class="num">~EUR 81</td></tr>
-            <tr><td>Startup (funded, team)</td><td class="num">1.00&times;</td><td class="num">EUR 95</td></tr>
-            <tr><td>Incubator / cohort</td><td class="num">1.15&times;</td><td class="num">~EUR 109</td></tr>
-          </tbody>
-        </table>
-        <p class="small muted">* Micro can sit below the floor on purpose, as a deliberate entry point and lower margin choice.</p>
-
-        <h3 style="margin-top:1.75rem">Location multipliers</h3>
-        <table class="tbl">
-          <thead><tr><th>Location</th><th class="num">Multiplier</th></tr></thead>
-          <tbody>
-            <tr><td>Portugal</td><td class="num">1.00&times;</td></tr>
-            <tr><td>Spain</td><td class="num">1.00&times;</td></tr>
-            <tr><td>Western / Northern EU</td><td class="num">1.25&times;</td></tr>
-            <tr><td>United Kingdom</td><td class="num">1.30&times;</td></tr>
-            <tr><td>United States</td><td class="num">1.40&times;</td></tr>
-          </tbody>
-        </table>
-
-        <h3 style="margin-top:1.75rem">Roughly how the hours add up</h3>
-        <ul class="clean">
-          <li><strong>Phase 1 mentoring</strong> is billed per hour, you set the total.</li>
-          <li><strong>Phase 2 design</strong> is per deliverable, for instance logo with two options ~16h, brand system ~8h, guidelines ~8h, website UI direction ~12h.</li>
-          <li><strong>Phase 3 AI structuring</strong> is a setup base of 8h (6h if you already use Claude), then brand skills, systems and workflows at ~4h each.</li>
-          <li>A standalone Phase 3 also includes an 8h immersion. Training is ~2h and included when Phase 3 is present. Maintenance is billed monthly, separate from the one time total.</li>
-        </ul>
-        <div class="note"><strong>Every quote shows total hours and the effective rate per hour</strong>, so there are no surprises. All numbers here are illustrative until I confirm them with you.</div>
-      </div>
-    </section>
-
-    <!-- 08 COMPETITION -->
-    <section class="block" id="competition">
-      <div class="wrap">
-        <span class="eyebrow marker">// 08 · The landscape //</span>
-        <h2 class="title">Who else is out there</h2>
-        <div class="grid g2">
-          <div class="cell"><h3>Big consultancies</h3><p class="small">Strong strategy, high price, slow, and they hand you a deck, not a running system. I'm faster, closer, and I leave you with the AI to run it.</p></div>
-          <div class="cell"><h3>Boutique strategists</h3><p class="small">Great on the human side, but usually no AI enablement. That's exactly the half I add.</p></div>
-          <div class="cell"><h3>AI consultants</h3><p class="small">Good at the tooling, weak on brand. They set up automation with no strategy behind it, so the output is generic.</p></div>
-          <div class="cell"><h3>Ready made tools</h3><p class="small">Things like Claude for Small Business. This is coopetition, honestly. I use these tools, I just add the brand and the setup a founder can't do alone.</p></div>
-        </div>
-        <p>So my spot is the overlap nobody really owns: a real brand from a pro, plus the AI system to run it, with proof it actually gets adopted.</p>
-      </div>
-    </section>
-
-    <!-- 09 SWOT -->
-    <section class="block" id="swot">
-      <div class="wrap">
-        <span class="eyebrow marker">// 09 · SWOT //</span>
-        <h2 class="title">Honest read</h2>
-        <div class="swot">
-          <div class="q"><h4>Strengths</h4><ul class="clean">
-            <li>~20 years of brand craft, real depth</li>
-            <li>Rare combination of strategy plus AI enablement</li>
-            <li>Proof of adoption (75% at Go Vocal) and self serve training</li>
-            <li>Low fixed costs, mostly my time</li>
-          </ul></div>
-          <div class="q"><h4>Weaknesses</h4><ul class="clean">
-            <li>Solo capacity, so my time is the ceiling</li>
-            <li>New offer, so the category needs explaining</li>
-            <li>Early on, no long portfolio of this exact service yet</li>
-          </ul></div>
-          <div class="q"><h4>Opportunities</h4><ul class="clean">
-            <li>Incubators want to look AI forward and give founders real value</li>
-            <li>Funding is flowing toward AI, so demand is rising</li>
-            <li>One cohort contract can turn into many micro clients</li>
-            <li>Higher multiplier markets (UK, US) for upside</li>
-          </ul></div>
-          <div class="q"><h4>Threats</h4><ul class="clean">
-            <li>AI tools keep commoditizing the "how"</li>
-            <li>Bigger players could bundle a similar offer</li>
-            <li>Client budgets tighten in a slow funding cycle</li>
-          </ul></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 10 GTM -->
-    <section class="block" id="gtm">
-      <div class="wrap">
-        <span class="eyebrow marker">// 10 · Go to market //</span>
-        <h2 class="title">Incubators first</h2>
-        <p>The plan is to land one or two recurring cohort contracts first, because that covers the income floor and everything else becomes upside. Marta, my primary persona, is reached best through referrals and ecosystem events, then LinkedIn. So the motion is warm intros and showing up where programs gather, not cold ads.</p>
-        <h3 style="margin-top:1.5rem">Target list</h3>
-        <p class="small muted" style="margin-bottom:.6rem">Portugal &amp; Spain, impact focus first.</p>
-        <div>
-          <span class="pill">Maze Impact · priority</span>
-          <span class="pill">Startup Lisboa</span>
-          <span class="pill">Unicorn Factory Lisboa</span>
-          <span class="pill">Lispolis</span>
-          <span class="pill">Taguspark</span>
-          <span class="pill">ANJE</span>
-          <span class="pill">Wayra · ES</span>
-          <span class="pill">SeedRocket · ES</span>
-          <span class="pill">Bcombinator · ES</span>
-        </div>
-        <ul class="clean" style="margin-top:1.25rem">
-          <li>Lead with a pilot for one cohort, small and concrete, so a program lead can say yes fast.</li>
-          <li>Use each cohort as a funnel into micro and small business packages.</li>
-          <li>Sell the standalone Phase 3 (AI structuring plus training) to funded startups, my Go Vocal capability sold on its own.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- 11 FINANCIALS -->
-    <section class="block" id="financials">
-      <div class="wrap">
-        <span class="eyebrow marker">// 11 · Financials //</span>
-        <h2 class="title">The shape of the money</h2>
-        <p>Costs are low, mostly my time. The path to stability is one or two recurring incubator contracts covering my income floor, with startup and higher multiplier work as the upside that lifts it toward the target.</p>
-        <div class="stat">
-          <div class="s"><div class="num">EUR 95/h</div><div class="lab">Break even floor. ~EUR 78/h effective in year 1 with Social Security exemption and reduced coefficient</div></div>
-          <div class="s"><div class="num">~115 h</div><div class="lab">Billable hours a month at capacity</div></div>
-          <div class="s"><div class="num">EUR 6k</div><div class="lab">Target monthly net, which needs ~EUR 11k monthly revenue</div></div>
-        </div>
-        <table class="tbl">
-          <thead><tr><th>Scenario</th><th class="num">Monthly revenue</th><th>What it takes</th></tr></thead>
-          <tbody>
-            <tr><td>Floor / entry</td><td class="num">~EUR 6–7k</td><td>Mostly PT micro and small work, one small cohort pilot</td></tr>
-            <tr><td>Stable</td><td class="num">~EUR 9–10k</td><td>One recurring cohort contract plus a couple of packages</td></tr>
-            <tr><td>Target</td><td class="num">~EUR 11k+</td><td>Two cohort contracts plus startup and UK/US higher multiplier work</td></tr>
-          </tbody>
-        </table>
-        <p class="small muted">All figures illustrative and directional. The EUR 6k net target is ambitious, so the higher multiplier mix is what sustains it while micro and Portugal act as the entry point.</p>
-      </div>
-    </section>
-
-    <!-- 12 RISKS -->
-    <section class="block" id="risks">
-      <div class="wrap">
-        <span class="eyebrow marker">// 12 · Risks //</span>
-        <h2 class="title">What could go wrong, and the plan</h2>
-        <div class="grid g2">
-          <div class="cell"><h3>Capacity is the ceiling</h3><p class="small">It's just me, so demand can outrun my hours. Mitigation: incubator contracts that reach many founders per hour, plus self serve training so clients keep going without me.</p></div>
-          <div class="cell"><h3>New category needs explaining</h3><p class="small">The strategy plus AI combo isn't a known box. Mitigation: lead with concrete pilots and proof of adoption, not abstract pitches.</p></div>
-          <div class="cell"><h3>AI keeps commoditizing</h3><p class="small">The "how" gets cheaper every month. Mitigation: my value sits in the human strategy and the stitching, which the tools don't replace.</p></div>
-          <div class="cell"><h3>Commitments and scope</h3><p class="small">I'll confirm exclusivity and any contractual boundaries before selling, especially for the startup AI work, so everything I take on is clean.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 13 ROADMAP -->
-    <section class="block" id="roadmap">
-      <div class="wrap">
-        <span class="eyebrow marker">// 13 · 90 day roadmap //</span>
-        <h2 class="title">First 90 days</h2>
-        <div class="timeline">
-          <div class="step"><div class="when">Days 1–30</div><div class="what"><h3>Sharpen and reach out</h3><p class="small">Finalize the pilot offer and pricing, confirm any contractual boundaries, and open warm conversations with the priority incubators, Maze Impact first.</p></div></div>
-          <div class="step"><div class="when">Days 31–60</div><div class="what"><h3>Land a pilot</h3><p class="small">Run a small, concrete cohort pilot with one program. Deliver Phase 1 strategy plus a light Phase 3 setup, and capture proof and testimonials.</p></div></div>
-          <div class="step"><div class="when">Days 61–90</div><div class="what"><h3>Convert and package</h3><p class="small">Turn the pilot into a recurring contract, package the micro and small business offers sourced from the cohort, and start conversations with one funded startup for standalone Phase 3.</p></div></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 14 KPIS -->
-    <section class="block" id="kpis">
-      <div class="wrap">
-        <span class="eyebrow marker">// 14 · KPIs //</span>
-        <h2 class="title">How I'll know it's working</h2>
-        <ul class="clean">
-          <li><strong>Recurring cohort contracts signed</strong>, the single most important number for stability.</li>
-          <li><strong>Monthly recurring revenue</strong> against the floor and the target.</li>
-          <li><strong>Effective rate per hour</strong>, staying at or above the EUR 95 floor across the mix.</li>
-          <li><strong>Cohort to package conversion</strong>, how many founders become micro or small clients.</li>
-          <li><strong>Adoption per engagement</strong>, is the team actually running the AI system after handover.</li>
-          <li><strong>Utilization</strong>, billable hours against my ~115 h monthly capacity.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- 15 CONTACT -->
-    <section class="block" id="contact">
-      <div class="wrap">
-        <span class="eyebrow marker">// 15 · Let's talk //</span>
-        <h2 class="title">Want to run a pilot?</h2>
-        <p class="lead">If you run a program and want your founders to leave with a real brand plus the AI to run it, let's start small and concrete.</p>
-        <p><a class="btn" href="mailto:isaberger@gmail.com">Let's chat
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M5 12l14 0"/><path d="M15 16l4 -4"/><path d="M15 8l4 4"/></svg>
-        </a></p>
-        <p class="small muted" style="margin-top:2rem">Isa Berger · Brand Designer &amp; Art Director · Lisbon &nbsp;·&nbsp; This is a working proposal. Prices, dates and projections are illustrative until confirmed.</p>
-      </div>
-    </section>
-  </main>
-</div>
-
-<script>
-// Mobile drawer
-var drawer=document.getElementById('drawer');
-document.getElementById('menuBtn').addEventListener('click',function(){drawer.classList.add('open')});
-document.getElementById('closeBtn').addEventListener('click',function(){drawer.classList.remove('open')});
-Array.prototype.forEach.call(drawer.querySelectorAll('a'),function(a){
-  a.addEventListener('click',function(){drawer.classList.remove('open')});
-});
-
-// Active section highlight in sidebar
-var links=Array.prototype.slice.call(document.querySelectorAll('nav.side a[data-sec]'));
-var map={};links.forEach(function(l){map[l.getAttribute('data-sec')]=l});
-var obs=new IntersectionObserver(function(entries){
-  entries.forEach(function(e){
-    if(e.isIntersecting){
-      links.forEach(function(l){l.classList.remove('active')});
-      var l=map[e.target.id];if(l)l.classList.add('active');
-    }
-  });
-},{rootMargin:'-45% 0px -50% 0px',threshold:0});
-document.querySelectorAll('section.block').forEach(function(s){obs.observe(s)});
-</script>
 </body>
 </html>
